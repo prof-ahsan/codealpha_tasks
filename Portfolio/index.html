@@ -1,1 +1,242 @@
-<h1>Portfolio</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahsan Ishtiaq | Frontend & React Developer</title>
+    <meta name="description" content="Ahsan Ishtiaq is a passionate front-end developer from Lahore, Pakistan, specializing in building modern web applications.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Ahsan<span>.Dev</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-nav">Let's Talk</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero">
+            <div class="blob-bg"></div>
+            <div class="container hero-container pt-xxl">
+                <div class="hero-content reveal">
+                    <p class="greeting">Hi there, I am</p>
+                    <h1 class="glitch" data-title="Ahsan Ishtiaq">Ahsan Ishtiaq</h1>
+                    <h2 class="role"><span class="gradient-text">Frontend & React Developer</span></h2>
+                    <p class="description">I'm a passionate developer with a keen eye for design and a love for creating seamless user experiences using modern technologies.</p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down" aria-label="Scroll Down">
+                <div class="mouse-icon"></div>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title reveal">About <span class="gradient-text">Me</span></h2>
+                <div class="about-grid">
+                    <div class="about-image reveal">
+                        <div class="image-wrapper">
+                            <div class="image-placeholder">AI</div>
+                        </div>
+                    </div>
+                    <div class="about-text reveal delay-1">
+                        <h3>Clean Code. High Performance.</h3>
+                        <p>Hello! I'm Ahsan Ishtiaq, a passionate front-end developer with a keen eye for design and a love for creating seamless user experiences.</p>
+                        <p>I specialize in building modern, responsive web applications using the latest technologies. Shortly after graduating, I joined the engineering team at an exciting tech lab where I work on a wide variety of interesting and meaningful projects on a daily basis.</p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <span class="stat-num">∞</span>
+                                <span class="stat-label">Lines of<br>Clean Code</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">10+</span>
+                                <span class="stat-label">Modern Libs<br>& Frameworks</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">Passion for<br>Web Dev</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-dim">
+            <div class="container">
+                <h2 class="section-title reveal">Core <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle reveal">Technologies and tools I use to bring ideas to life.</p>
+                <div class="skills-grid reveal delay-1">
+                    <div class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>Frontend Architecture</h3>
+                        <p>HTML5, CSS3, JavaScript, React.js</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>Styling & Design</h3>
+                        <p>Tailwind CSS, Bootstrap, Framer-Motion</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">⚙️</div>
+                        <h3>Backend & CMS</h3>
+                        <p>Node.js, WordPress</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">☁️</div>
+                        <h3>Version Control & Tools</h3>
+                        <p>Git, GitHub, Modern JS Ecosystem</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title reveal">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal">
+                        <div class="project-img placeholder-img">🛒</div>
+                        <div class="project-content">
+                            <span class="project-tag">E-Commerce Web</span>
+                            <h3>Modern Storefront</h3>
+                            <p>A full-stack e-commerce experience with seamless checkout features.</p>
+                            <a href="https://e-commerceprojectsite.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">View Demo →</a>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card reveal delay-1">
+                        <div class="project-img placeholder-img alt">🍦</div>
+                        <div class="project-content">
+                            <span class="project-tag">Frontend Clone</span>
+                            <h3>Frozen Flake Clone</h3>
+                            <p>An interactive and beautifully styled clone of the Frozen Flake ice cream business website.</p>
+                            <a href="https://frozenflake.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">View Demo →</a>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card reveal delay-2">
+                        <div class="project-img placeholder-img alt2">📝</div>
+                        <div class="project-content">
+                            <span class="project-tag">WordPress</span>
+                            <h3>Custom Portfolio</h3>
+                            <p>Custom-themed WordPress website showcasing my initial frontend web development skills.</p>
+                            <a href="https://exampleportfolio.infinityfreeapp.com/?i=2" target="_blank" rel="noopener noreferrer" class="project-link">View Demo →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="section bg-dim">
+            <div class="container">
+                <h2 class="section-title reveal">My <span class="gradient-text">Experience</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Present</span>
+                            <h3>Frontend & React Developer</h3>
+                            <h4>Tech Lab Engineering Team</h4>
+                            <p>Working on a wide variety of interesting and meaningful responsive layout projects, ensuring maintainable, scalable code, and high performance applications.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="resume-cta reveal delay-1">
+                    <a href="https://drive.google.com/file/d/12OJpMVu0KwadHzRGomTXofIwfAg9QnrZ/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download My Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container contact-container">
+                <div class="contact-text reveal">
+                    <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+                    <p>Have a project in mind or just want to say hi? Feel free to send a message. I'm currently open to new opportunities.</p>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <span class="info-icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:contact.ahsanishtiaq@gmail.com">contact.ahsanishtiaq@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📱</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+92 313 4731202</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Lahore, Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form reveal delay-1" action="mailto:contact.ahsanishtiaq@gmail.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="Name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="Email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="Message" rows="5" required placeholder="Your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content border-top">
+            <div class="footer-logo">Ahsan<span>.Dev</span></div>
+            <p class="copyright">&copy; 2026 Ahsan Ishtiaq. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/prof-ahsan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+                <a href="https://www.linkedin.com/in/mahsan-ishtiaq/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">IN</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
